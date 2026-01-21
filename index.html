@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+}
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2a4d, #1a3f73);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    width: 360px;
+    background: linear-gradient(180deg, #0b1f3a, #0e2b4f);
+    border-radius: 20px;
+    padding: 30px 25px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+/* Profile Image */
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #4da3ff;
+    margin: 0 auto 15px;
+    background: url("profile.jpg") center/cover no-repeat;
+}
+/* Name */
+.card h1 {
+    font-size: 22px;
+    font-weight: 600;
+}
+.subtitle {
+    color: #4da3ff;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+/* Section Titles */
+.label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #9ecbff;
+    margin-top: 18px;
+}
+.value {
+    font-size: 15px;
+    margin-top: 5px;
+}
+/* About Me */
+.about {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 10px;
+    color: #dbe9ff;
+}
+/* Social Icons */
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+.icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #4da3ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #4da3ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.icon:hover {
+    background: #4da3ff;
+    color: #0b1f3a;
+}
+</style>
+</head>
+<body>
+<div class="card">
+    <img src="https://web.facebook.com/photo/?fbid=197271692964480&set=a.118989914125992" alt="Profile Picture">
+    <div class="avatar"></div>
+    <!-- Name -->
+    <h1>Clyde  Narvasa</h1>
+    <div class="subtitle">BSIT STUDENT</div>
+    <!-- Info -->
+    <div class="label">COURSE</div>
+    <div class="value">Bachelor of Science in Information Technology</div>
+    <div class="label">YEAR LEVEL</div>
+    <div class="value">3rd Year</div>
+    <div class="label">SCHOOL</div>
+    <div class="value">ACLC of Mandaue</div>
+    <div class="label">EMAIL</div>
+    <div class="value">Clydekhael@gmail.com</div>
+    <!-- About -->
+    <div class="label">ABOUT ME</div>
+    <p class="about">
+        I am a Bachelor of Science in Information Technology student 
+        who is passionate about learning and continuous self-development. 
+        I actively enhance my skills in web development using HTML, CSS,
+        and PHP, aiming to become a skilled, dependable, and professional
+        IT practitioner.
+    </p>
+    <!-- Icons -->
+    <div class="icons">
+        <div class="icon">F</div>
+        <div class="icon">@</div>
+        <div class="icon">GH</div>
+    </div>
+</div>
+</body>
+</html>
